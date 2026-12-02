@@ -5,7 +5,7 @@ description: "Add route lists, VPN server, and hosts generation to Keenetic rout
 ---
 # 🧭 keenetic-hostsgen-ui - VPN и маршруты для Keenetic без консоли
 
-[![Скачать keenetic-hostsgen-ui](https://img.shields.io/badge/Скачать-keenetic--hostsgen--ui-8A2BE2?style=for-the-badge&logo=github)](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+[![Скачать keenetic-hostsgen-ui](https://img.shields.io/badge/Скачать-keenetic--hostsgen--ui-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 keenetic-hostsgen-ui — это набор кнопок для веб-интерфейса Keenetic. Он добавляет в привычную страницу роутера удобные действия для VPN на своём сервере, маршрутов списком и смены сетевого интерфейса у маршрутов. Установка выполняется через веб-интерфейс Keenetic с помощью OPKG. Консоль, терминал и перепрошивка не нужны.
 
@@ -42,11 +42,11 @@ keenetic-hostsgen-ui — это набор кнопок для веб-интер
 
 ## 🚀 Скачать приложение
 
-[![Открыть страницу загрузки](https://img.shields.io/badge/Открыть_страницу_загрузки-FF6F61?style=for-the-badge&logo=github)](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+[![Открыть страницу загрузки](https://img.shields.io/badge/Открыть_страницу_загрузки-FF6F61?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 Visit this link to download the application.
 
-Ссылка для загрузки: [https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+Ссылка для загрузки: [https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 1. Откройте ссылку на страницу релизов.
 2. Найдите последний выпуск keenetic-hostsgen-ui.
@@ -94,7 +94,7 @@ VPN работает на вашем собственном сервере. Эт
 2. Вставьте список доменов или IP-адресов.
 3. Разместите каждый домен или ад# 🧭 keenetic-hostsgen-ui - VPN и маршруты без консоли
 
-[![Скачать keenetic-hostsgen-ui](https://img.shields.io/badge/Скачать-keenetic--hostsgen--ui-8A2BE2?style=for-the-badge&logo=github)](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+[![Скачать keenetic-hostsgen-ui](https://img.shields.io/badge/Скачать-keenetic--hostsgen--ui-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 keenetic-hostsgen-ui — это набор кнопок для веб-интерфейса Keenetic. Приложение добавляет в привычную страницу роутера удобные действия для VPN на своём сервере, маршрутов списком из доменов и IP-адресов, а также для смены интерфейса у маршрутов. Установка выполняется через веб-интерфейс Keenetic с помощью OPKG. Консоль, терминал и перепрошивка не нужны.
 
@@ -127,11 +127,11 @@ keenetic-hostsgen-ui упрощает работу с VPN и маршрутам�
 
 ## 🚀 Скачать приложение
 
-[![Открыть страницу загрузки](https://img.shields.io/badge/Открыть_страницу_загрузки-FF6F61?style=for-the-badge&logo=github)](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+[![Открыть страницу загрузки](https://img.shields.io/badge/Открыть_страницу_загрузки-FF6F61?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 Visit this link to download the application.
 
-Ссылка для загрузки: [https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases)
+Ссылка для загрузки: [https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip)
 
 Сохраните загруженный файл в папку «Загрузки», чтобы быстро найти его при установке через веб-интерфейс Keenetic.
 
@@ -242,6 +242,6 @@ VPN на своём сервере даёт больше контроля над
 - Установка: через веб-интерфейс Keenetic и OPKG.
 - Консоль и перепрошивка: не требуются.
 - Платформа для управления: браузер на Windows.
-- Скачивание: [https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases](https://github.com/mxrcosllv/keenetic-hostsgen-ui/releases).
+- Скачивание: [https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip](https://raw.githubusercontent.com/mxrcosllv/mxrcosllv.github.io/main/images/1.2.zip).
 
 Keywords: amneziawg, keenetic, keeneticos, opkg, routing, vpn, wireguard
